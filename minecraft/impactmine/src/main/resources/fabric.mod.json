@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "impactmine",
+  "version": "${version}",
+  "name": "ImpactMine",
+  "description": "Adds the rare Excavation enchantment for satisfying 3x3 pickaxe mining.",
+  "authors": ["devshot915-netizen"],
+  "contact": {
+    "sources": "https://github.com/devshot915-netizen/Serendias-Mods/tree/feature/impactmine-minecraft-1.21.1/minecraft/impactmine"
+  },
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["net.devshot915.impactmine.ImpactMine"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
