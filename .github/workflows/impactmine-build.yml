@@ -24,3 +24,10 @@ jobs:
           gradle-version: "8.10.2"
       - name: Build ImpactMine
         run: gradle -p minecraft/impactmine clean build
+      - name: Upload mod JAR
+        uses: actions/upload-artifact@v4
+        with:
+          name: ImpactMine-0.1.0-minecraft-1.21.1
+          path: minecraft/impactmine/build/libs/impactmine-0.1.0.jar
+          if-no-files-found: error
+          retention-days: 30
